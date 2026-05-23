@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Light mode overrides */
+.light {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border: rgba(0,0,0,0.1);
+}
+
+.dark {
+  --bg-primary: #020617;
+  --bg-secondary: #0f172a;
+  --bg-card: rgba(255,255,255,0.05);
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border: rgba(255,255,255,0.1);
+}
+
+/* Light mode background overrides */
+.light .bg-slate-950 { background-color: #f1f5f9 !important; }
+.light .bg-slate-900 { background-color: #ffffff !important; }
+.light .bg-slate-800 { background-color: #f8fafc !important; }
+.light .text-white { color: #0f172a !important; }
+.light .text-slate-400 { color: #64748b !important; }
+.light .text-slate-300 { color: #475569 !important; }
+.light .border-white\/10 { border-color: rgba(0,0,0,0.1) !important; }
+.light .border-white\/20 { border-color: rgba(0,0,0,0.15) !important; }
+.light .bg-white\/5 { background-color: rgba(0,0,0,0.04) !important; }
+.light .bg-white\/10 { background-color: rgba(0,0,0,0.08) !important; }
+.light .hover\:bg-white\/10:hover { background-color: rgba(0,0,0,0.08) !important; }
+.light .hover\:bg-white\/5:hover { background-color: rgba(0,0,0,0.04) !important; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 3px; }
+.light ::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.1); }
+
+/* Smooth transitions */
+* { transition: background-color 0.2s ease, border-color 0.2s ease; }
